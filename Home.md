@@ -36,3 +36,5 @@ _***Screen with path of the bus in the map***_
 <img src="https://raw.githubusercontent.com/3dartix/bus_stops/master/image/Edit%20panel.jpg" width="600">
 
 _***Screen with edit panel***_
+
+Для загрузки информации о маршрутах на сервер будет использоваться несколько плагинов.
