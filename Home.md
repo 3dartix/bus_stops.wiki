@@ -32,5 +32,5 @@ _***Screen with path of the bus in the map***_
 * Данные о геолокации и времени остановки транспорта.
 * Также администратору будет доступна панель для загрузки файла с информацией, которая будет автоматически обработана и занесена в базу.
 
-![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/Edit%20panel.jpg)
+![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/Edit%20panel.jpg =100x20)
 _***Screen with edit panel***_
