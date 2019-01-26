@@ -4,7 +4,7 @@
 
 User can see map of area with his location after start app. Besides on the map will icons of urban or corporate bus stops are available. 
 
-![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/zoomMax.jpg)
+![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/zoomMax.jpg =250x)
 _***Main screen of app***_
 
 При взаимодействии со значком (автобусной остановки) пользователю откроется дополнительное меню с названием остановки, где можно будет увидеть полный список транспорта, останавливающегося на остановке, а значок на карте увеличится и начнет мигать. 
@@ -32,5 +32,5 @@ _***Screen with path of the bus in the map***_
 * Данные о геолокации и времени остановки транспорта.
 * Также администратору будет доступна панель для загрузки файла с информацией, которая будет автоматически обработана и занесена в базу.
 
-![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/Edit%20panel.jpg =100x20)
+![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/Edit%20panel.jpg)
 _***Screen with edit panel***_
