@@ -5,7 +5,7 @@
 User can see map of area with his location after start app. Besides on the map will icons of urban or corporate bus stops are available. 
 
 ![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/zoomMax.jpg)
-_**Main screen of app**_
+_##### Main screen of app_
 
 При взаимодействии со значком (автобусной остановки) пользователю откроется дополнительное меню с названием остановки, где можно будет увидеть полный список транспорта, останавливающегося на остановке, а значок на карте увеличится и начнет мигать. 
 
