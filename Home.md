@@ -33,4 +33,4 @@ _***Screen with path of the bus in the map***_
 * Также администратору будет доступна панель для загрузки файла с информацией, которая будет автоматически обработана и занесена в базу.
 
 ![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/Edit%20panel.jpg)
-
+_***Screen with edit panel***_
