@@ -14,7 +14,7 @@ _***Menu with all numbers routes of the stop***_
 
 Для того чтобы посмотреть время прибытия автобуса на остановку, пользователю нужно выбрать его из списка открытого меню. Поверх открытого меню откроется еще одно меню, где будет отображено все время прибытия транспорта на остановку, а также полный список его остановок и кнопка, показывающая на карте полный путь маршрута.
 
-![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/zoomMin1.jpg)
+![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/zoomMin2.jpg)
 _***Screen with arrival time of the bus***_
 
 ![Image of Yaktocat](https://raw.githubusercontent.com/3dartix/bus_stops/master/image/zoomMin3.jpg)
