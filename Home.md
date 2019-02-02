@@ -73,6 +73,9 @@ _***Screen with edit panel***_
 
 > 11,528844,182339,on-street metered bay,Albany Street,"Albany Street, Camden, NW1",2,"Ј6 per hour, max stay 4 hours.",London Borough of Camden,"Charges apply 0830 -1830 Mon - Fri, 0830-1330 Sat. Free Sundays and public holidays"
 
+<img src="https://raw.githubusercontent.com/3dartix/bus_stops/master/image/settingForPlagin.jpg" width="600">
 
+После успешной обработки информация из файла будет переведена в единую структуру и сохранена на сервере.  
+      
    
  
