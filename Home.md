@@ -1,5 +1,11 @@
 ## This will convenient for people use urban or corporation transport.
 
+### Описание проекта.
+
+Проект позволит пользователю оперативно сориентироваться в существующих маршрутах и местоположении остановок. Основная задача проекта собрать все маршруты мира в единую базу данных и отслеживать их на карте. 
+
+Аналоги: транспортное приложение Moovit, Spb Transport Online.  
+
 ### How it works
 
 User can see map of area with his location after start app. Besides on the map will icons of urban or corporate bus stops are available. 
