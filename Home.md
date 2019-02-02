@@ -71,6 +71,8 @@ _***Screen with edit panel***_
 
 После успешной загрузки файлов на сервер, пользователю будут предложены настройки для категории файлов, где присутствуют названия полей, а также настройки для файлов, где информация размещена подряд через разделители, например:
 
-> 11,528844,182339,on-street metered bay,Albany Street,"Albany Street, Camden, NW1",2,"Ј6 per hour, max stay 4 hours.",London Borough of Camden,"Charges apply 0830 -1830 Mon - Fri, 0830-1330 Sat. Free Sundays and public holidays",,,,,,, > 
+> 11,528844,182339,on-street metered bay,Albany Street,"Albany Street, Camden, NW1",2,"Ј6 per hour, max stay 4 hours.",London Borough of Camden,"Charges apply 0830 -1830 Mon - Fri, 0830-1330 Sat. Free Sundays and public holidays"
+
+
    
  
