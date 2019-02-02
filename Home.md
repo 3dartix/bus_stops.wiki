@@ -46,5 +46,10 @@ _***Screen with edit panel***_
 ### Структура хранения данных. 
 
 В качестве единой структуры хранения выбран текстовый формат с разделителями csv.
-**City Name A ; City Name B ; Route number ; Route path ; Classification ; Payment** 
+
+**City Name A ; City Name B ; Route number ; Route path ; Classification ; Payment**
+
+Где **City Name A** - название города откуда начинает движение транспорт, **City Name B** - название города где находится конечная остановка транспорта (при условии, что транспорт междугородний), **Route number** - номер маршрута, **Route path** - в этом поле будет содержаться информация о координатах, времени и названиях остановок в следующем формате: 
+
+**number** # **latitude** # **longitude** # **value** # **time** # **name**
  
