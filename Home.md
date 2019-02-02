@@ -75,7 +75,7 @@ _***Screen with edit panel***_
 
 <img src="https://raw.githubusercontent.com/3dartix/bus_stops/master/image/settingForPlagin.jpg" width="600">
 
-После успешной обработки информация из файла будет переведена в единую структуру и сохранена на сервере в файл **название города.csv**  
+После успешной обработки информация из файла будет переведена в единую структуру и сохранена на сервере в файл **CityName.csv**  
       
    
  
