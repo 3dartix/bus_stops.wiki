@@ -43,4 +43,8 @@ _***Screen with edit panel***_
 
 <img src="https://raw.githubusercontent.com/3dartix/bus_stops/master/image/scheme_2.jpg">
 
-Структура хранения данных. 
+### Структура хранения данных. 
+
+В качестве единой структуры хранения выбран текстовый формат с разделителями csv.
+**City Name A ; City Name B ; Route number ; Route path ; Classification ; Payment** 
+ 
