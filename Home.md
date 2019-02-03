@@ -28,7 +28,7 @@ _***Screen with path of the bus in the map***_
 
 ### Processing by the server
 
-<img src="https://raw.githubusercontent.com/3dartix/bus_stops/master/image/scheme_2.jpg">
+
 
 ### Единая структура хранения данных. 
 
